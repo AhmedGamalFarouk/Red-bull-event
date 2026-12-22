@@ -1,5 +1,11 @@
 [
   {
+    "slug": "midnight-swiss",
+    "ref": "redesign/midnight-swiss",
+    "name": "Midnight Swiss",
+    "thesis": "Editorial Swiss design on a Red Bull navy field featuring a 12-column hairline grid, Archivo and Geist typography, index tables, and a single red accent."
+  },
+  {
     "slug": "category-standard",
     "ref": "redesign/category-standard",
     "name": "Category Standard",
@@ -10,11 +16,5 @@
     "ref": "redesign/aluminium",
     "name": "Aluminium",
     "thesis": "Brutalist identity program using silver and can-blue checkerboard quarter-panels with Anybody typography and slot-aligned can poses."
-  },
-  {
-    "slug": "midnight-swiss",
-    "ref": "redesign/midnight-swiss",
-    "name": "Midnight Swiss",
-    "thesis": "Editorial Swiss design on a Red Bull navy field featuring a 12-column hairline grid, Archivo and Geist typography, index tables, and a single red accent."
   }
 ]

@@ -1,5 +1,15 @@
 [
   {
+    "slug": "midnight-swiss",
+    "ref": "redesign/midnight-swiss",
+    "name": "Midnight Swiss",
+    "thesis": "Editorial Swiss design on a Red Bull navy field featuring a 12-column hairline grid, Archivo and Geist typography, index tables, and a single red accent.",
+    "path": "/drafts/midnight-swiss/",
+    "poster": "/drafts/posters/midnight-swiss.jpg",
+    "commit": "eb55d9d",
+    "builtAt": "2026-09-25T20:49:42.594Z"
+  },
+  {
     "slug": "category-standard",
     "ref": "redesign/category-standard",
     "name": "Category Standard",
@@ -18,15 +28,5 @@
     "poster": "/drafts/posters/aluminium.jpg",
     "commit": "d43849b",
     "builtAt": "2026-09-25T20:38:52.948Z"
-  },
-  {
-    "slug": "midnight-swiss",
-    "ref": "redesign/midnight-swiss",
-    "name": "Midnight Swiss",
-    "thesis": "Editorial Swiss design on a Red Bull navy field featuring a 12-column hairline grid, Archivo and Geist typography, index tables, and a single red accent.",
-    "path": "/drafts/midnight-swiss/",
-    "poster": "/drafts/posters/midnight-swiss.jpg",
-    "commit": "eb55d9d",
-    "builtAt": "2026-09-25T20:49:42.594Z"
   }
 ]
